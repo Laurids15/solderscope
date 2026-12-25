@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solderscope"
+description = "Linux app for USB microscopes that only come with a phone app. Live view, measuring, and PCB inspection."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY.md", "src/solderscope/fonts/OFL.txt"]
+authors = [{ name = "Laurids15" }]
+requires-python = ">=3.10"
+keywords = ["microscope", "pcb", "electronics", "endoscope", "useeplus", "sup-anesok", "supercamera"]
+classifiers = [
+  "Environment :: X11 Applications :: Qt",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+dependencies = ["PySide6-Essentials>=6.5", "numpy>=1.24", "pyusb>=1.2.1", "libusb-package>=1.0.26"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff"]
+
+[project.scripts]
+solderscope = "solderscope.app:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "solderscope.__version__" }
+
+[tool.setuptools.package-data]
+solderscope = ["fonts/*", "*.svg"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["build"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]

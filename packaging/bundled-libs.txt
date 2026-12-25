@@ -1,0 +1,17 @@
+# X11 helper libraries that Qt needs and that some distros do not install.
+# From Ubuntu 20.04, so they run on every glibc from 2.31. sha256, then path.
+c9b5d1ad4af57397b1bd77e0a92750e34419def134c0282a0836ae9efc07cf64 pool/universe/x/xcb-util-cursor/libxcb-cursor0_0.1.1-4ubuntu1_amd64.deb
+83f9a455c8c6e787fcad27a84108704c7aa7669405f2af097cd25cfeeb10d82a pool/main/x/xcb-util/libxcb-util1_0.4.0-0ubuntu3_amd64.deb
+03cf5acb68f7d6bffa378f9d30e8d519ee3e5b10340df741af8c0d8bbaf5d3d4 pool/main/x/xcb-util-wm/libxcb-icccm4_0.4.1-1.1_amd64.deb
+4002be5159fe91fcfbc6cdb68871163dbfd5c1092341bb51f26079e25b421d92 pool/main/x/xcb-util-image/libxcb-image0_0.4.0-1build1_amd64.deb
+6cfbd86d2e1c66d2d8d0a6a17f27f0b825fc0d595647674714a2926a616bdae6 pool/main/x/xcb-util-keysyms/libxcb-keysyms1_0.4.0-1build1_amd64.deb
+5486323b1a43b8d4d1f19986fac99a25c00676cd5596926d973e4966c8f05a84 pool/main/x/xcb-util-renderutil/libxcb-render-util0_0.3.9-1build1_amd64.deb
+300c205cf611ce1cfae89fb490c7aeec297aea0ccb82ea15d9941078a09882e3 pool/main/libx/libxcb/libxcb-xkb1_1.14-2_amd64.deb
+508da595aaca39deb9ab09e3aad5619ad7b7703032413d39a226a72a28f36765 pool/main/libx/libxcb/libxcb-randr0_1.14-2_amd64.deb
+d5423de927f855b1a266b9b66e16e4ae9e067664c9337b5aaf57fb98b4791647 pool/main/libx/libxcb/libxcb-render0_1.14-2_amd64.deb
+d6699f1b0182e7175ec4df6dfd26d91a4b4cbf9fd6ab16b7b430aca1bd54092f pool/main/libx/libxcb/libxcb-shape0_1.14-2_amd64.deb
+776c691acd4fcdad314f0f09c98927a608cbc422007ce0f0c88e9d6711773217 pool/main/libx/libxcb/libxcb-shm0_1.14-2_amd64.deb
+d79b16f888b16031cfc25bbf6f92b404f421d7965e625cede4825b15aa795e6e pool/main/libx/libxcb/libxcb-sync1_1.14-2_amd64.deb
+9fbb1bbb105749359d99580bd388bcfec472cf3c6ff7f3b353ee78e61ec1bb81 pool/main/libx/libxcb/libxcb-xfixes0_1.14-2_amd64.deb
+b704ce1751dd938025b88a84c4054d4f36651661e473efeb3da8ed39aaf05868 pool/main/libx/libxkbcommon/libxkbcommon0_0.10.0-1_amd64.deb
+929d5e4ee88d6f5f3b09e238ffae60d667e4c9c4731a0210227b092fc578c6ac pool/main/libx/libxkbcommon/libxkbcommon-x11-0_0.10.0-1_amd64.deb

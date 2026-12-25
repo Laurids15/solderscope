@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Solderscope
+GenericName=USB Microscope
+Comment=Live view, measuring, and PCB inspection for USB microscopes
+Exec=solderscope
+Icon=solderscope
+Terminal=false
+Categories=Science;Electronics;
+Keywords=microscope;pcb;solder;endoscope;inspection;
+StartupWMClass=solderscope
